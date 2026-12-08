@@ -1,0 +1,10 @@
+#titulo {
+  color: navy;
+  font-size: 32px;
+  text-align: center;
+}
+
+.destacado {
+  background-color: gold;
+  padding: 8px;
+}

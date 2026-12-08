@@ -1,0 +1,20 @@
+.padre {
+  position: relative;
+  border: 3px solid blue ;
+  padding: 20px;
+  width: 400px;
+  height: 400px;
+}
+
+.hijo {
+   position: absolute;
+   top: 20px;
+   left: 20px;
+   width: 200px;
+   height: 200px;
+   padding: 20px;
+   margin: 0;
+   border: 2px dashed orange;
+   background-color: rgb(131, 64, 131);
+
+}

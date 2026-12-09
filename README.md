@@ -11,13 +11,14 @@ te manda un aviso como no se puede dividir entre cero
 o solo se aceptan numeros y te termina automaticamente el programa
 sin marcarte erro necesariamente.
 
- .aquí voy subiendo todos los códigos, tareas y prácticas en Python que hemos estado haciendo en el segundo parcial (del grupo 305) 
+ aquí voy subiendo todos los códigos, tareas y prácticas en Python que hemos estado haciendo en el ultimo (del grupo 305) 
  para tener todo respaldado y ordenado.
 
 #¿Qué contienen  las carpetas?
 
 # Unidad_1 a Unidad_4 y Unidad_5/ EJERCICIOS: Aquí están las prácticas acomodadas por cada unidad que vamos viendo en clase.
-# modulo_1 y modulo_2: Ejercicios separados por módulos para ir agarrándole la onda poco a poco.
+
+# modulo_1 y modulo_2: Ejercicios separados por módulos para ir entendiendo mejor poco a poco.
 # certificacion_python_305: Códigos de prueba y prácticas para ir estudiando para la certificación de Python.
 # Ejercicios_2p_305, ejercicio_305 y ejercicios: Tareas rápidas, ejercicios sueltos y actividades extra que nos dejan.
 # catálogos/ reportes: Aquí se guardan los catálogos y los reportes que van sacando los programas.

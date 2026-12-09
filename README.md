@@ -24,7 +24,5 @@ sin marcarte erro necesariamente.
 # __pycache__: Carpetita que crea Python en automático cuando ejecuto los códigos (no se mueve).
 
 #Archivos sueltos
-
-# app.py: El archivo principal donde corre todo el programa.
 # README.md: Este archivo para explicar rápido qué hay en el repositorio.
 #.gitignore: Configuración para que Git no suba archivos basura o temporales.
